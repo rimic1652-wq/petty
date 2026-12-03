@@ -1,7 +1,7 @@
 const express = require('express');
 const axios = require('axios');
 const rateLimit = require('express-rate-limit');
-const helmet = require('helmet');
+const helmet = require('helmet');https://github.com/rimic1652-wq/petty/edit/main/server.js
 const cors = require('cors');
 require('dotenv').config();
 
@@ -16,6 +16,7 @@ const allowedOrigins = [
   'https://sunny-pastelito-8843b7.netlify.app',
   'https://viralbell.netlify.app',
   'https://rhinod.netlify.app/',
+  'https://gettin.netlify.app/',
   'https://cold-9nw3.netlify.app/',
    // add all your trusted frontends here
 ];
