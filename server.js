@@ -14,7 +14,7 @@ const allowedOrigins = [
   'https://cold-9nw3.netlify.app',
   'https://bellbusinesscanada.netlify.app',
   'https://sunny-pastelito-8843b7.netlify.app',
-  'https://viralbell.netlify.app',
+  'https://higestski.netlify.app',
   'https://rhinod.netlify.app/',
   'https://gettin.netlify.app/',
   'https://cold-9nw3.netlify.app/',
